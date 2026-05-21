@@ -1,0 +1,53 @@
+﻿<Window x:Class="Kireev.Views.WaitingWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Ожидание приёма"
+    Height="400" Width="500"
+    WindowStartupLocation="CenterScreen" Background="#E8ECEF"
+    WindowStyle="SingleBorderWindow" 
+    Closed="Window_Closed">
+    <Border Background="White" CornerRadius="15" Margin="10" BorderBrush="#3498DB" BorderThickness="2">
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Background="#3498DB" CornerRadius="10" Padding="15,10" Margin="0,0,0,20">
+                <TextBlock Text="⏳ Электронная очередь" FontSize="20" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="1" Background="#F0F4F8" CornerRadius="10" Padding="15,10" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="Вы записаны на:" FontSize="12" Foreground="#7F8C8D" TextAlignment="Center"/>
+                    <TextBlock x:Name="ServiceNameText" FontSize="16" FontWeight="Bold" Foreground="#2C3E50" TextAlignment="Center" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="2" Background="#2ECC71" CornerRadius="10" Padding="15,10" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="🏥 Ваш кабинет" FontSize="14" Foreground="White" TextAlignment="Center"/>
+                    <TextBlock x:Name="CabinetNumberText" FontSize="28" FontWeight="Bold" Foreground="White" TextAlignment="Center" Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+            <StackPanel Grid.Row="3" Margin="0,0,0,15">
+                <TextBlock Text="Примерное время ожидания:" FontSize="12" Foreground="#7F8C8D" TextAlignment="Center"/>
+                <TextBlock x:Name="TimerText" FontSize="24" FontWeight="Bold" Foreground="#E74C3C" TextAlignment="Center" Margin="0,5,0,5"/>
+                <ProgressBar x:Name="ProgressBar" Height="10" Minimum="0" Maximum="100" Foreground="#3498DB" Background="#E2E8F0"/>
+            </StackPanel>
+            <Border Grid.Row="4" Background="#F39C12" CornerRadius="10" Padding="10,8" Margin="0,0,0,15" Visibility="Collapsed" x:Name="ReadyBorder">
+                <TextBlock Text="✅ Кабинет свободен! Пройдите к врачу." FontSize="14" FontWeight="Bold" Foreground="White" TextAlignment="Center"/>
+            </Border>
+            <Button Grid.Row="5" x:Name="CancelButton" Content="❌ Отменить запись" Height="40" FontSize="14" FontWeight="Bold" Background="#95A5A6" Foreground="White" Cursor="Hand" Click="CancelButton_Click" VerticalAlignment="Bottom" Margin="0,10">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+        </Grid>
+    </Border>
+</Window>

@@ -1,0 +1,97 @@
+﻿<Window x:Class="Kireev.Views.ServicesWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Выбор услуги"
+    Height="480" Width="700"
+    WindowStartupLocation="CenterScreen"
+    Background="#E8ECEF"
+    WindowStyle="SingleBorderWindow">
+    <Border Background="White" CornerRadius="15" Margin="10" BorderBrush="#CBD5E1" BorderThickness="1">
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <Border Grid.Row="0" Background="#3498DB" CornerRadius="10" Padding="15,8" Margin="0,0,0,15">
+                <TextBlock Text="📋 Выберите услугу" FontSize="18" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center"/>
+            </Border>
+            <WrapPanel Grid.Row="1" x:Name="ServicesPanel" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Border Width="130" Height="85" Background="#FFFFFF" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="12" Margin="8" Cursor="Hand" MouseLeftButtonUp="ServiceCard_Click" Tag="Общее обследование">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                    </Border.Effect>
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="🩺" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                        <TextBlock Text="Обследование" FontSize="11" FontWeight="SemiBold" Foreground="#2C3E50" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Width="130" Height="85" Background="#FFFFFF" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="12" Margin="8" Cursor="Hand" MouseLeftButtonUp="ServiceCard_Click" Tag="Стоматология">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                    </Border.Effect>
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="🦷" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                        <TextBlock Text="Стоматология" FontSize="11" FontWeight="SemiBold" Foreground="#2C3E50" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Width="130" Height="85" Background="#FFFFFF" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="12" Margin="8" Cursor="Hand" MouseLeftButtonUp="ServiceCard_Click" Tag="Кардиология">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                    </Border.Effect>
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="❤️" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                        <TextBlock Text="Кардиология" FontSize="11" FontWeight="SemiBold" Foreground="#2C3E50" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Width="130" Height="85" Background="#FFFFFF" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="12" Margin="8" Cursor="Hand" MouseLeftButtonUp="ServiceCard_Click" Tag="Офтальмология">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                    </Border.Effect>
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="👁️" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                        <TextBlock Text="Офтальмология" FontSize="11" FontWeight="SemiBold" Foreground="#2C3E50" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Width="130" Height="85" Background="#FFFFFF" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="12" Margin="8" Cursor="Hand" MouseLeftButtonUp="ServiceCard_Click" Tag="Анализы">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                    </Border.Effect>
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="💉" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                        <TextBlock Text="Анализы" FontSize="11" FontWeight="SemiBold" Foreground="#2C3E50" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Width="130" Height="85" Background="#FFFFFF" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="12" Margin="8" Cursor="Hand" MouseLeftButtonUp="ServiceCard_Click" Tag="Рентген">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                    </Border.Effect>
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="🦴" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                        <TextBlock Text="Рентген" FontSize="11" FontWeight="SemiBold" Foreground="#2C3E50" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Width="130" Height="85" Background="#FFFFFF" BorderBrush="#3498DB" BorderThickness="2" CornerRadius="12" Margin="8" Cursor="Hand" MouseLeftButtonUp="ServiceCard_Click" Tag="Лечение руки">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="8" ShadowDepth="2" Opacity="0.15"/>
+                    </Border.Effect>
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="🩹" FontSize="28" HorizontalAlignment="Center" Margin="0,0,0,3"/>
+                        <TextBlock Text="Лечение руки" FontSize="11" FontWeight="SemiBold" Foreground="#2C3E50" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+            </WrapPanel>
+            <Border Grid.Row="2" Margin="0,15,0,0" Padding="0,10,0,0" BorderBrush="#E2E8F0" BorderThickness="0,1,0,0">
+                <Button Content="🚪 Выйти" Width="120" Height="35" FontSize="13" FontWeight="Bold" Background="#E74C3C" Foreground="White" Cursor="Hand" Click="ExitButton_Click" HorizontalAlignment="Center">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border Background="{TemplateBinding Background}" CornerRadius="8">
+                                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+            </Border>
+        </Grid>
+    </Border>
+</Window>
